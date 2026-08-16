@@ -1,0 +1,3 @@
+welcome=Hello {{name}}, welcome to {{product}}!
+reset=Hi, reset your password via {{url}} within 24 hours.
+promo=Hi {{name}}, everything is {{off}}% off today!

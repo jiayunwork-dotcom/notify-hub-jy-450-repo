@@ -1,0 +1,3 @@
+tenant,rate_per_min,channels
+acme,1,email|sms
+beta,60,email|push

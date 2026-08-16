@@ -1,0 +1,6 @@
+{"tenant":"acme","channel":"email","user":"alice","template":"welcome","vars":{"name":"Alice","product":"NotifyHub"}}
+{"tenant":"acme","channel":"email","user":"bob","template":"welcome","vars":{"name":"Bob","product":"NotifyHub"}}
+{"tenant":"acme","channel":"push","user":"carol","template":"welcome","vars":{"name":"Carol","product":"NotifyHub"}}
+{"tenant":"acme","channel":"email","user":"dave","template":"welcome","vars":{"name":"Dave"}}
+{"tenant":"beta","channel":"email","user":"erin","template":"reset","vars":{"url":"https://example.com/reset/abc"}}
+{"tenant":"beta","channel":"push","user":"frank","template":"promo","vars":{"name":"Frank","off":"20"}}
